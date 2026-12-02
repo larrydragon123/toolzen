@@ -341,7 +341,7 @@ export const en: TranslationDict = {
       howToTitle: 'How to Use PDF Compress',
       howTo: 'Upload a PDF to see its original file size. Choose a compression level (Basic/Standard/Extreme), click compress, and the tool displays the compressed size and compression ratio. Download when satisfied. All processing happens locally in your browser.',
       faq: [
-        { q: 'What is the difference between compression levels?', a: 'Basic removes redundant data only, preserving full quality (~20-40% reduction). Standard applies moderate image compression (~40-60% reduction). Extreme maximizes compression (~60-80% reduction) with some quality loss.' },
+        { q: 'What is the difference between compression levels?', a: 'Basic compacts the PDF structure. Standard and Extreme also recompress supported photos and scans. Extreme reduces image quality further. Savings depend on the document. If the result is no smaller, you can download the original.' },
         { q: 'Will compression affect content quality?', a: 'Basic mode is fully lossless. Standard and Extreme modes primarily compress embedded images; text content is unaffected.' },
         { q: 'Are my files uploaded?', a: 'No. All compression happens locally in your browser. Your files never leave your device.' },
       ],
